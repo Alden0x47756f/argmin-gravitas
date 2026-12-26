@@ -28,7 +28,7 @@ So what just happened?
 
 * _In January_, the best systems were around chance (30%) on GPQA (hard science). By November, 4o was getting "around PhD" (60%) on the hardest Diamond set.
 
-* _Feb_: first "million-token" context window (Gemini 1.5), but there's a steep fall in performance as you go through it. 
+* _Feb_: [Gemini 1.5](https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024/) gets a million-token context window, but there's a steep fall in performance as you go through it.
 
 * _Feb_: first proper text+audio+image model (Gemini 1.5)
 
@@ -49,7 +49,7 @@ So what just happened?
 
 * 🚨 Over the year, the best systems jumped from 5% to 50% on SWE-Bench Verified (real coding tasks).
 
-* _Dec_: the first LLM that handles streaming video input (Gemini Live)
+* _Dec_: Gemini 2.0's [Multimodal Live API](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024/) takes streaming video input.
 
 * _Dec_: Gemini Deep Research is the first strong agent (for lit-reviews) but no one notices.
 
